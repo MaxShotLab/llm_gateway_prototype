@@ -23,7 +23,7 @@ identify → select route → quote (estimate, hard maximum) → reserve maximum
 
 ## 2. Funding buckets and eligibility
 
-**BIL-R06 · Eligibility matrix (TD-47).** "Catalog" is the model's current catalog assignment at authorization (TD-23). "Label" is the Gateway-supplied Basic/Premium label on the model; it governs Chat and API text alike.
+**BIL-R06 · Eligibility matrix (TD-47/85).** "Catalog" is the model's current catalog assignment at authorization (TD-23). For subscription allowances, "Label" is the Gateway-supplied effective Basic/Premium class frozen for the account's paid period (SUB-R11–R13), which may differ from the latest global catalog label; it governs Chat and API text alike.
 
 | Bucket | Chat text | Studio image/video | API text | API media | Consumes subscription text windows | Expiry |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ Prove each case against the live Gateway with one real funded request and one co
 
 **Inputs** ([LAUNCH_CONFIG_V0](./LAUNCH_CONFIG_V0.md)): key default budgets and catalogs, media grace window, provider-cost ceilings, plan allowances and windows, funded-term catalog set.
 
-**Open items:** live Free/Referral funding scope on Studio and API (TD-47, engineering to verify); free-model (`F`) quota and post-quota funding policy ([SUBSCRIPTION §7](./SUBSCRIPTION.md)); live crypto-deposit path (TD-25).
+**Open items:** live Free/Referral funding scope on Studio and API (TD-47, engineering to verify); free-model (`F`) daily amount and reset boundary ([SUBSCRIPTION §7](./SUBSCRIPTION.md)); live crypto-deposit path (TD-25).
 
 **Out of scope at launch:** per-key balances or wallets (TD-24); key-level subscription windows or a key toggle for allowance use; a public quote-confirm endpoint; IDs or a log for pre-dispatch rejections.
 

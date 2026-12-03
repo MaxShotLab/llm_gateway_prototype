@@ -17,8 +17,14 @@
 | Hold auto-release | 24 h after dispatch | Decided (TD-49) | — | SPEC_BILLING §5 |
 | Pending video jobs per account | 3 | Decided (existing Studio limit) | — | SPEC_BILLING §5 |
 | Provider health backoff | remove from routing after 5 consecutive 5xx/timeouts in 10 min; re-probe every 5 min | Placeholder | Operations | PRV-R27 |
+| Gateway live-offering routing lease duration | Short expiry for every live offering; 5 min is a Provider Service PRD proposal, not approved | Placeholder | Operations | PRV-R31, TD-86 |
 | Performance display sample minimum | 100 dispatched attempts in a 7-day window | Placeholder | Operations | PRV-R34 |
 | Per-offering provider-cost ceiling | 1.5 × the offering's published customer rate | Placeholder | Finance | PRV-R21, PRV-R24 |
+| Free-model `F` request provider-cost guardrail | No value approved | Placeholder | Operations + finance | PRV-R21, TD-87 |
+| Free-model `F` daily quota amount and reset boundary | No value approved | Placeholder | Product + operations | SUB-R08, TD-88 |
+| Routine upstream base/cost price auto-update band | ±50% (Provider Service PRD proposal; not approved) | Placeholder | Operations + finance | PRV-R28, TD-83 |
+| Automatically sourced provider-price expiry | 30 min (Provider Service PRD proposal; not approved) | Placeholder | Operations | PRV-R28, TD-92 |
+| Automatic Basic/Premium classification safeguards | 60% price percentile, ±5 percentage-point / 24 h hysteresis, 25% batch-change review trigger (Provider Service PRD proposals; not approved) | Placeholder | Product + operations | PRV-R31, TD-85 |
 | Subscription plan prices, allowances, windows | as in the current live subscription configuration | Existing configuration; verify values | Commercial | SUBSCRIPTION |
 | AIT Genesis outstanding cap and curve | 50,000 AIT; `R(s) = 600[1 + 2(s/C)²]` (proposed, DEC-04 sign-off pending) | Placeholder | Founder/quant | SPEC_TOKEN §2–3 |
 | MAX genesis sale | 50,000,000 MAX at $0.10 | Decided (TD-09; execution pending) | Commercial | SPEC_TOKEN §6 |
